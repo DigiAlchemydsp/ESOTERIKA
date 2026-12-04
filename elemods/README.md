@@ -3,17 +3,18 @@
 `elemods · Digitone mk1 · OS 1.44`
 
 ```
-ONE VESSEL. FOUR NAMES.
+ONE VESSEL. FIVE NAMES.
 NO FIRE WITHOUT THE VESSEL.
 ```
 
 | vessel | whisper |
 |---|---|
-| `esoterika-1.0-os1.44.elemod` | the vessel |
-| `ruin-1.1-os1.44.elemod` | the iron choir |
-| `xtal-1.1-os1.44.elemod` | the twin moons |
-| `void-1.1-os1.44.elemod` | the wandering star |
-| `crepus-1.0-os1.44.elemod` | the sun and moon |
+| `esoterika-1.2-os1.44.elemod` | the vessel |
+| `ruin-1.2-os1.44.elemod` | the iron choir |
+| `xtal-1.2-os1.44.elemod` | the twin moons |
+| `void-1.2-os1.44.elemod` | the wandering star |
+| `crepus-1.1-os1.44.elemod` | the sun and moon |
+| `shrdz-1.0-os1.44.elemod` | the loom of moments |
 
 ```
 THE CORE IS NOT GIVEN.
@@ -25,7 +26,7 @@ NO FIRMWARE. NO .SYX.
 
 1. Bear the core.
 2. Set the vessel. Add the names.
-3. Seal `1.2 ` — four glyphs; the last is silence.
+3. Seal `1.4 ` — four glyphs; the last is silence.
 4. Return the fire.
 
 > A name alone is empty. The vessel is required.

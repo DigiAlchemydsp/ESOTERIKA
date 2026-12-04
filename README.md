@@ -17,7 +17,7 @@
 ┌─────────────────────────────────────────────────────────────┐
 │  AS ABOVE, SO BELOW.                                        │
 │  THE MACRO CONTAINS THE WHOLE.                              │
-│  FOUR CHAMBERS TURN BENEATH ONE SKY.                        │
+│  FIVE CHAMBERS TURN BENEATH ONE SKY.                        │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -37,11 +37,12 @@
 
 | glyph | vessel | whisper |
 |:--:|---|---|
-| ┃◈┃ | `esoterika-1.0-os1.44.elemod` | the vessel and the page-host |
-| ┃△┃ | `ruin-1.1-os1.44.elemod` | fold · crush |
-| ┃◇┃ | `xtal-1.1-os1.44.elemod` | pan · wrmz |
-| ┃⟁┃ | `void-1.1-os1.44.elemod` | wob · pan |
-| ┃☾┃ | `crepus-1.0-os1.44.elemod` | tilt · dj |
+| ┃◈┃ | `esoterika-1.2-os1.44.elemod` | the vessel and the page-host |
+| ┃△┃ | `ruin-1.2-os1.44.elemod` | fold · crush |
+| ┃◇┃ | `xtal-1.2-os1.44.elemod` | pan · wrmz |
+| ┃⟁┃ | `void-1.2-os1.44.elemod` | wob · pan |
+| ┃☾┃ | `crepus-1.1-os1.44.elemod` | tilt · dj |
+| ┃⧗┃ | `shrdz-1.0-os1.44.elemod` | stutter · loop |
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -54,8 +55,8 @@
 ### ┃ the rite ┃
 
 1. Bear the core into **elekloader**.
-2. Set **ESOTERIKA** as the vessel. Add any of the four names.
-3. Mark the seal `1.2 ` — four glyphs; the last is silence.
+2. Set **ESOTERIKA** as the vessel. Add any of the five names.
+3. Mark the seal `1.4 ` — four glyphs; the last is silence.
 4. Return the fire with **Transfer**.
 
 > A name alone is empty. The vessel is required.
